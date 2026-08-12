@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LensCraft Studio - Booking</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-camera"></i>
+                <h1>LensCraft Studio</h1>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="index.html#portfolio">Portfolio</a></li>
+                    <li><a href="booking.html" class="active">Book Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h2>Book a Photo Shoot</h2>
+            <p>Fill out the form below, and we will contact you shortly</p>
+        </div>
+    </section>
+
+    <section class="book-section">
+        <div class="container">
+            <div class="booking-grid">
+                <div class="booking-info">
+                    <h3>Why Choose Us?</h3>
+                    <ul>
+                        <li>✅ Professional equipment</li>
+                        <li>✅ Over 10 years of experience</li>
+                        <li>✅ Personalized approach</li>
+                        <li>✅ Fast photo processing</li>
+                        <li>✅ Flexible discount system</li>
+                    </ul>
+                    <div style="margin-top: 2rem;">
+                        <h3>Contacts</h3>
+                        <p><i class="fas fa-phone"></i> +7 775 793 2132</p>
+                        <p><i class="fas fa-envelope"></i> info@lenscraft.kz</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Almaty Arena Rams, Almaty</p>
+                    </div>
+                </div>
+                <div class="booking-form">
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Type of Shooting *</label>
+                            <select id="service" name="service" required>
+                                <option value="">Select a service</option>
+                                <option value="wedding">Wedding Photography</option>
+                                <option value="portrait">Portrait Session</option>
+                                <option value="business">Business Photography</option>
+                                <option value="family">Family Session</option>
+                                <option value="event">Event Coverage</option>
+                                <option value="fashion">Fashion Shoot</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Preferred Date</label>
+                            <input type="date" id="date" name="date">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Additional Information</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell us about your requirements..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" style="width: 100%;">Submit Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 style="color: var(--primary); margin-bottom: 1rem;">Thank you for your request!</h2>
+            <p>We have received your booking inquiry. Our manager will contact you soon to confirm the details.</p>
+            <button onclick="window.location.href='index.html'" class="btn-primary" style="margin-top: 1.5rem;">Back to Home</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>LensCraft Studio</h3>
+                    <p>Professional photo studio with a personalized approach.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#services">Services</a></li>
+                        <li><a href="index.html#portfolio">Portfolio</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Almaty Arena Rams, Almaty</li>
+                        <li><i class="fas fa-phone"></i> +7 775 793 2132</li>
+                        <li><i class="fas fa-envelope"></i> info@lenscraft.kz</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LensCraft Studio</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

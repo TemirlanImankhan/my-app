@@ -1,0 +1,83 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #c5c6ca;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100vw;
+  min-height: 100vh;
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-top: 20px;
+  background: rgb(218, 189, 189);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+th {
+  background-color: #afa8a8;
+  padding: 15px;
+  font-size: 13px;
+  text-transform: uppercase;
+  color: #64748b;
+  border-bottom: 1px solid #b7babd;
+}
+
+td {
+  padding: 15px;
+  border-bottom: 1px solid #6f7072;
+  color: #1e293b;
+}
+
+/* Стили для ярких кнопок */
+button {
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+
+/* Красивые инпуты */
+input, select {
+  border: 1px solid #000000 !important;
+  transition: all 0.3s ease !important;
+}
+
+input:focus {
+  outline: none;
+  border-color: #6366f1 !important;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1) !important;
+}
+
+/* Кастомный скроллбар */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #555657;
+  border-radius: 10px;
+}
